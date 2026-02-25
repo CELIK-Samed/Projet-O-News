@@ -1,0 +1,172 @@
+html {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;  
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    height: 100%;
+}
+
+
+header { 
+    
+    background-image: url(../images/nicole.jpg);
+    background-color: transparent;
+    background-size: cover;
+    background-position: center;
+    width: 50%;
+    height: 100vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3em 1em 1em 1em;
+}
+
+a {
+    text-decoration: underline;
+    color: #007bff;
+    font-weight: bold;
+    font-size: small;
+}
+
+a:hover{
+    color: #0056b3 ;
+}
+
+article { 
+
+    flex: 0 0 50%;
+    border: 1px solid #eaeaea;
+    background-color: white;
+    padding: 1em;
+}
+
+.description { 
+    text-align: right;
+    background-color:rgba(120, 120, 120, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding-right: 1.5em;
+    padding-left: 1.5em;
+}
+
+main { 
+    background-color: #f9f9f9;
+    width: 50%;
+    height: 100%;
+    padding-right: 0.5em;
+}
+
+section { display: flex;
+    flex-wrap: wrap;   
+}
+
+figure {
+    display: flex;
+    align-content: flex-start;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0;
+}
+
+
+.en_tete { 
+    margin-left: 1.5em;
+}
+
+.logo_Oclock {
+    width: 40px;
+    height: auto;
+    margin-top: 0.2em;
+} 
+
+.icon {
+    width: 30px;
+    height: auto;
+}
+
+.date {
+    color: lightgray;  
+}
+
+p{
+    font-size: small;
+}
+
+.nom {
+    font-weight: bold;
+}
+
+.label{
+    font-size: x-small;
+    padding: 0.5em;
+    color: white;
+    border-radius: 0.2em;
+    display: inline-block;
+    text-transform: uppercase;
+    font-weight: bold;   
+}
+
+.label--news{
+    background-color: #98dc62;
+}
+
+.label--team{
+    background-color: #dc5e53;
+}
+
+.label--work {
+    background-color: #0766f0;    
+}
+
+nav{
+    align-self:flex-end;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: normal;
+    padding: 0.8em;
+    text-shadow: 1px 1px 1px black;
+}
+
+.mini_desc {
+    color: white;
+    font-style: italic;
+    font-weight: normal;
+    font-size: small;
+}
+
+.logo_titre {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8em;  
+}
+
+h1 {
+    display: flex;
+    flex-direction: column;
+    font-size: x-large;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.titre_description { 
+    margin-bottom: 0; 
+}
+
+.scroll {
+    height: 90vh;
+    overflow-y: scroll;
+    scrollbar-color: black #eaeaea;
+    scrollbar-width: 20px;
+}
+
+
