@@ -24,6 +24,6 @@ Le but était de reproduire la maquette, en utilisant HTML et CSS, avec gestion 
 
 1. Cloner le repo :  
 ```bash
-git clone https://github.com/CELIK-Samed/oNews.git
+git clone https://github.com/CELIK-Samed/Projet-O-News.git
 cd oNews
 Ouvrir le fichier atelier.html avec Open with Five Server
